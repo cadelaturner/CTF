@@ -91,4 +91,7 @@ Hosting through CTFd is easy and intuitive. If you would like an educational dis
 Once you have setup the educational discount, head to their [pricing page](https://ctfd.io/pricing/) and select a plan, and create a new instance.
 
 # Setup
-Once you have your server setup, CTFd has a great [tutorial](https://docs.ctfd.io/tutorials/getting-started/) on how to setup your challenges.
+Once you have your server setup, CTFd has a great [tutorial](https://docs.ctfd.io/tutorials/getting-started/) on how to setup your challenges.# CTF
+# CTF
+# CTF
+# CTF
